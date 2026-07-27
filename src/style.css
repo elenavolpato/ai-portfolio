@@ -1,0 +1,232 @@
+:root {
+  --bg: #0a0a0f;
+  --bg-card: #121218;
+  --bg-card-soft: #16161e;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-soft: rgba(255, 255, 255, 0.06);
+
+  --text: #f2f0ee;
+  --text-muted: #9b98a5;
+  --text-faint: #6b6874;
+
+  --light-blue: #87f9e6;
+  --raposinha-pink: #ff00e1;
+  --gradient-accent: linear-gradient(90deg, var(--light-blue) 0%, var(--raposinha-pink) 100%);
+  --gradient-glow: radial-gradient(
+    ellipse 60% 50% at 60% 15%,
+    rgba(255, 61, 87, 0.22) 0%,
+    rgba(178, 62, 150, 0.14) 35%,
+    rgba(90, 40, 140, 0.08) 55%,
+    transparent 75%
+  );
+
+  --chip-pink: #ff00e19d;
+  --chip-blue: #4f8dff;
+  --chip-teal: #87f9e6;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 10px;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  background-color: var(--bg);
+  background-image: var(--gradient-glow);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::before {
+  background-image:
+    radial-gradient(1px 1px at 63.9% 2.5%, rgba(255, 255, 255, 0.44), transparent 100%),
+    radial-gradient(1px 1px at 14% 10.2%, rgba(255, 255, 255, 0.56), transparent 100%),
+    radial-gradient(1px 1px at 3.2% 9.4%, rgba(255, 255, 255, 0.53), transparent 100%),
+    radial-gradient(1px 1px at 2.7% 19.9%, rgba(255, 255, 255, 0.43), transparent 100%),
+    radial-gradient(1px 1px at 58.9% 80.9%, rgba(255, 255, 255, 0.62), transparent 100%),
+    radial-gradient(1px 1px at 16% 42.3%, rgba(255, 255, 255, 0.4), transparent 100%),
+    radial-gradient(1px 1px at 95.7% 33.7%, rgba(255, 255, 255, 0.48), transparent 100%),
+    radial-gradient(1px 1px at 35.9% 34.4%, rgba(255, 255, 255, 0.63), transparent 100%),
+    radial-gradient(1px 1px at 73% 53.6%, rgba(255, 255, 255, 0.38), transparent 100%),
+    radial-gradient(1px 1px at 29.3% 62.9%, rgba(255, 255, 255, 0.55), transparent 100%),
+    radial-gradient(1px 1px at 70.5% 4.6%, rgba(255, 255, 255, 0.62), transparent 100%),
+    radial-gradient(1px 1px at 98.5% 85.5%, rgba(255, 255, 255, 0.48), transparent 100%),
+    radial-gradient(1px 1px at 45.3% 83.4%, rgba(255, 255, 255, 0.48), transparent 100%),
+    radial-gradient(1px 1px at 21% 26.7%, rgba(255, 255, 255, 0.56), transparent 100%),
+    radial-gradient(1px 1px at 17.1% 72.9%, rgba(255, 255, 255, 0.51), transparent 100%),
+    radial-gradient(1px 1px at 27% 92.5%, rgba(255, 255, 255, 0.59), transparent 100%),
+    radial-gradient(1px 1px at 84.3% 77.6%, rgba(255, 255, 255, 0.64), transparent 100%),
+    radial-gradient(1px 1px at 80.5% 40.1%, rgba(255, 255, 255, 0.42), transparent 100%),
+    radial-gradient(1px 1px at 94.3% 87.6%, rgba(255, 255, 255, 0.42), transparent 100%),
+    radial-gradient(1px 1px at 49.9% 88.5%, rgba(255, 255, 255, 0.4), transparent 100%),
+    radial-gradient(1px 1px at 14% 74.5%, rgba(255, 255, 255, 0.61), transparent 100%),
+    radial-gradient(1px 1px at 42.8% 58.4%, rgba(255, 255, 255, 0.43), transparent 100%),
+    radial-gradient(1px 1px at 99.8% 51%, rgba(255, 255, 255, 0.61), transparent 100%),
+    radial-gradient(1px 1px at 86.1% 15.3%, rgba(255, 255, 255, 0.63), transparent 100%),
+    radial-gradient(1px 1px at 42.2% 6.4%, rgba(255, 255, 255, 0.56), transparent 100%),
+    radial-gradient(1px 1px at 46.8% 25.1%, rgba(255, 255, 255, 0.59), transparent 100%),
+    radial-gradient(1px 1px at 11.5% 88.5%, rgba(255, 255, 255, 0.62), transparent 100%),
+    radial-gradient(1px 1px at 34% 29.4%, rgba(255, 255, 255, 0.51), transparent 100%),
+    radial-gradient(1px 1px at 95.4% 87.6%, rgba(255, 255, 255, 0.69), transparent 100%),
+    radial-gradient(1px 1px at 76.2% 50.8%, rgba(255, 255, 255, 0.65), transparent 100%),
+    radial-gradient(1px 1px at 29.8% 63.9%, rgba(255, 255, 255, 0.4), transparent 100%),
+    radial-gradient(1px 1px at 76.3% 53.9%, rgba(255, 255, 255, 0.56), transparent 100%),
+    radial-gradient(1px 1px at 48.9% 11.2%, rgba(255, 255, 255, 0.66), transparent 100%),
+    radial-gradient(1px 1px at 83.2% 30.8%, rgba(255, 255, 255, 0.43), transparent 100%),
+    radial-gradient(1px 1px at 56.7% 7.9%, rgba(255, 255, 255, 0.64), transparent 100%),
+    radial-gradient(1px 1px at 97.8% 53.3%, rgba(255, 255, 255, 0.39), transparent 100%),
+    radial-gradient(1px 1px at 47.5% 55%, rgba(255, 255, 255, 0.53), transparent 100%),
+    radial-gradient(1px 1px at 60.7% 96.4%, rgba(255, 255, 255, 0.6), transparent 100%),
+    radial-gradient(1px 1px at 39.9% 67.2%, rgba(255, 255, 255, 0.5), transparent 100%),
+    radial-gradient(1px 1px at 51.8% 12.1%, rgba(255, 255, 255, 0.37), transparent 100%),
+    radial-gradient(1px 1px at 2.1% 55.4%, rgba(255, 255, 255, 0.35), transparent 100%),
+    radial-gradient(1px 1px at 70.8% 5.9%, rgba(255, 255, 255, 0.67), transparent 100%),
+    radial-gradient(1px 1px at 86% 7.1%, rgba(255, 255, 255, 0.45), transparent 100%),
+    radial-gradient(1px 1px at 48.5% 53.9%, rgba(255, 255, 255, 0.44), transparent 100%),
+    radial-gradient(1px 1px at 47.3% 40.7%, rgba(255, 255, 255, 0.38), transparent 100%),
+    radial-gradient(1px 1px at 43.1% 42.4%, rgba(255, 255, 255, 0.65), transparent 100%),
+    radial-gradient(1px 1px at 5.4% 65.3%, rgba(255, 255, 255, 0.37), transparent 100%),
+    radial-gradient(1px 1px at 72.8% 80.1%, rgba(255, 255, 255, 0.44), transparent 100%),
+    radial-gradient(1px 1px at 19% 44.9%, rgba(255, 255, 255, 0.41), transparent 100%),
+    radial-gradient(1px 1px at 46.3% 87.4%, rgba(255, 255, 255, 0.51), transparent 100%),
+    radial-gradient(1px 1px at 86.1% 55%, rgba(255, 255, 255, 0.58), transparent 100%),
+    radial-gradient(1px 1px at 54.1% 1.5%, rgba(255, 255, 255, 0.67), transparent 100%),
+    radial-gradient(1px 1px at 84.9% 16.6%, rgba(255, 255, 255, 0.52), transparent 100%),
+    radial-gradient(1px 1px at 86.5% 90.2%, rgba(255, 255, 255, 0.48), transparent 100%),
+    radial-gradient(1px 1px at 98.5% 26.5%, rgba(255, 255, 255, 0.45), transparent 100%);
+  animation: twinkle-a 4.5s ease-in-out infinite;
+}
+
+body::after {
+  background-image:
+    radial-gradient(2px 2px at 69.7% 73.1%, rgba(255, 255, 255, 0.56), transparent 100%),
+    radial-gradient(1.5px 1.5px at 29.7% 96.9%, rgba(255, 255, 255, 0.8), transparent 100%),
+    radial-gradient(1.5px 1.5px at 5.7% 58.4%, rgba(255, 255, 255, 0.52), transparent 100%),
+    radial-gradient(1.5px 1.5px at 50.8% 85.1%, rgba(255, 255, 255, 0.74), transparent 100%),
+    radial-gradient(1.5px 1.5px at 67.5% 23.5%, rgba(255, 255, 255, 0.88), transparent 100%),
+    radial-gradient(1.5px 1.5px at 57% 57.9%, rgba(255, 255, 255, 0.75), transparent 100%),
+    radial-gradient(2px 2px at 41.9% 58.4%, rgba(255, 255, 255, 0.87), transparent 100%),
+    radial-gradient(1.5px 1.5px at 20.4% 71.6%, rgba(255, 255, 255, 0.61), transparent 100%),
+    radial-gradient(2px 2px at 13.1% 64.6%, rgba(255, 255, 255, 0.63), transparent 100%),
+    radial-gradient(2px 2px at 75.2% 7.3%, rgba(255, 255, 255, 0.75), transparent 100%),
+    radial-gradient(1.5px 1.5px at 56.3% 10%, rgba(255, 255, 255, 0.7), transparent 100%),
+    radial-gradient(1.5px 1.5px at 13.2% 34.9%, rgba(255, 255, 255, 0.85), transparent 100%),
+    radial-gradient(2px 2px at 37% 15.8%, rgba(255, 255, 255, 0.74), transparent 100%),
+    radial-gradient(1.5px 1.5px at 98.7% 65.4%, rgba(255, 255, 255, 0.77), transparent 100%),
+    radial-gradient(1.5px 1.5px at 55.5% 93.2%, rgba(255, 255, 255, 0.88), transparent 100%),
+    radial-gradient(1.5px 1.5px at 13.4% 11.5%, rgba(255, 255, 255, 0.8), transparent 100%),
+    radial-gradient(1.5px 1.5px at 15.5% 28.2%, rgba(255, 255, 255, 0.79), transparent 100%),
+    radial-gradient(2px 2px at 20.4% 63.4%, rgba(255, 255, 255, 0.7), transparent 100%),
+    radial-gradient(1.5px 1.5px at 25.1% 90.8%, rgba(255, 255, 255, 0.54), transparent 100%),
+    radial-gradient(1.5px 1.5px at 42.4% 27.7%, rgba(255, 255, 255, 0.63), transparent 100%),
+    radial-gradient(1.5px 1.5px at 13.1% 98%, rgba(255, 255, 255, 0.8), transparent 100%),
+    radial-gradient(1.5px 1.5px at 55.2% 42.8%, rgba(255, 255, 255, 0.54), transparent 100%),
+    radial-gradient(1.5px 1.5px at 94.5% 69.1%, rgba(255, 255, 255, 0.72), transparent 100%),
+    radial-gradient(1.5px 1.5px at 83.5% 58.3%, rgba(255, 255, 255, 0.67), transparent 100%),
+    radial-gradient(1.5px 1.5px at 4.2% 36.5%, rgba(255, 255, 255, 0.86), transparent 100%),
+    radial-gradient(1.5px 1.5px at 21% 25%, rgba(255, 255, 255, 0.64), transparent 100%),
+    radial-gradient(1.5px 1.5px at 56% 87.5%, rgba(255, 255, 255, 0.87), transparent 100%),
+    radial-gradient(1.5px 1.5px at 23.7% 16.3%, rgba(255, 255, 255, 0.85), transparent 100%),
+    radial-gradient(2px 2px at 2.5% 73.7%, rgba(255, 255, 255, 0.81), transparent 100%),
+    radial-gradient(1.5px 1.5px at 41.2% 67%, rgba(255, 255, 255, 0.61), transparent 100%);
+  animation: twinkle-b 6.5s ease-in-out infinite;
+  animation-delay: -2.4s;
+}
+
+@keyframes twinkle-a {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes twinkle-b {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  35% {
+    opacity: 0.35;
+  }
+  65% {
+    opacity: 0.8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after {
+    animation: none;
+  }
+}
+
+#app {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(255, 61, 87, 0.35);
+}
+
+.gradient-text {
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+}

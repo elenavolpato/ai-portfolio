@@ -1,0 +1,123 @@
+// Single source of truth for Elena's persona: bio, skills, experience,
+// projects, and contact info. Used both to build the Gemini system prompt
+// and to render rich content cards (skills grid, project cards, contact card).
+
+export const identity = {
+  name: "Elena Volpato",
+  role: "Full Stack Developer",
+  location: "Trentino-South Tyrol, Italy",
+}
+
+export const bio = `Elena Volpato — Full Stack Developer.
+
+Born and raised in Brazil, now living in Trentino-South Tyrol, Italy — traded caipirinhas and soft mountains for the Dolomites and speck, no regrets.
+
+Changed careers in 2021 from event and presentations project manager to front-end developer — went from managing live events to making buttons that actually work (and secretly judging the client's choice of blue).
+
+Worked for two years at a German startup (LaLeTu / Digi Sapiens) as a front-end developer, building software that helps children learn to read. Alongside that, built a few personal apps on the side.
+
+In 2026, completed a Master's in Full Stack Development at Epicode Institute of Technology, becoming a full-stack developer.
+
+What drives her: creative problem solving — untangling messy code and building things that just work, even when it means hours of debugging (and a few gray hairs along the way).
+
+Fun fact: "raposinha" comes from her surname, which means "piccola volpe" (tiny fox) in Italian — "raposinha" in Portuguese.`
+
+export const skills = [
+  {
+    category: "Frontend",
+    items: ["React", "Vue 3", "Angular", "Bootstrap", "Angular Material", "Styled Components", "Tailwind CSS", "Vite", "i18next", "TypeScript"],
+  },
+  {
+    category: "Backend",
+    items: ["Spring Boot", "REST APIs", "Mailgun", "Java"],
+  },
+  {
+    category: "Database",
+    items: ["PostgreSQL"],
+  },
+  {
+    category: "Other",
+    items: ["API integration", "Responsive design", "QA / testing", "Agile / Sprint workflows", "Team collaboration"],
+  },
+]
+
+export const experience = [
+  {
+    org: "LaLeTu — Digi Sapiens",
+    role: "Frontend Developer",
+    period: "~2 years",
+    detail:
+      "German startup building software that helps children learn to read. Built with Angular + Bootstrap, implemented responsive design across the app, fixed countless bugs, and helped implement a new business model.",
+  },
+  {
+    org: "Epicode Institute of Technology",
+    role: "Master's in Full Stack Development",
+    period: "Completed 2026",
+    detail:
+      "A full-time, intensive program with a hands-on approach, featuring weekly projects to be completed individually or in groups. My final project was ChoreMate.",
+  },
+]
+
+export const projects = [
+  {
+    id: "choremate",
+    name: "ChoreMate App",
+    description:
+      "Organize your household chores and make everyday life easier. Final project for the Full Stack Development Master's at Epicode — ongoing, with more improvements in development. Currently supports creating a household, adding people to it, adding preset or personalized tasks, and assigning tasks to group members.",
+    tech: ["React", "Redux", "Vite", "Bootstrap", "Spring Boot", "PostgreSQL", "Mailgun", "REST API"],
+    live: "https://choremate.raposinha.dev",
+    repo: "https://github.com/elenavolpato/FE-houseHoldChores",
+  },
+  {
+    id: "seasonal-food",
+    name: "Seasonal Food App",
+    description:
+      "Check the seasonality of produce in Italy. Built to solve a real problem: figuring out what fruits and vegetables are actually in season in a new country/region, since there wasn't an intuitive existing solution. Uses data from slowfood.it.",
+    tech: ["React", "Styled Components", "Tailwind", "i18next"],
+    live: "https://seasonalfood.raposinha.dev",
+    repo: "https://github.com/elenavolpato/seasonalfood",
+  },
+  {
+    id: "weather-app",
+    name: "Weather App",
+    description: "Simple weather forecast app built with the OpenWeather API. Built during the Epicode Master's program — turned out well enough to publish.",
+    tech: ["React", "Bootstrap", "OpenWeather API", "Responsive design"],
+    live: "https://meteo-app.raposinha.dev/",
+    repo: "https://github.com/elenavolpato/meteo-app",
+  },
+  {
+    id: "laletu",
+    name: "LaLeTu — Digi Sapiens",
+    description:
+      "Nearly 2 years of experience at a German startup. Worked full-time as a frontend developer using Angular and Bootstrap daily. Implemented the app's responsive design, fixed countless bugs, and helped implement a new business model.",
+    tech: ["Angular", "Bootstrap", "Angular Material", "REST API", "Sprint workflow"],
+    live: "https://www.laletu.de/home",
+    repo: "",
+  },
+  {
+    id: "circuito-memoria",
+    name: "Circuito da Memória Paulistana",
+    description:
+      "Short project for a São Paulo cultural initiative — a 2-month project for the São Paulo prefecture. Worked as frontend developer and QA analyst.",
+    tech: ["Vue", "Tailwind", "QA"],
+    live: "https://circuitomemoriapaulistana.com.br/",
+    repo: "",
+  },
+  {
+    id: "meditation-timer",
+    name: "Meditation Timer",
+    description:
+      "First developer project, built during lockdown. A customizable meditation timer that goes beyond just duration: three Tibetan bell sound options, plus optional reminder sounds during the session (three bells play by default at the end).",
+    tech: ["Vue 3", "Tailwind", "Vite"],
+    live: "https://meditate.raposinha.dev/",
+    repo: "https://github.com/elenavolpato/meditate",
+  },
+]
+
+export const contact = {
+  email: "elena@raposinha.dev",
+  site: "https://raposinha.dev",
+  linkedin: "https://www.linkedin.com/in/elenavolpato/",
+  github: "https://github.com/elenavolpato/",
+  resumeUrl: "",
+}
