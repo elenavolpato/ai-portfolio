@@ -18,9 +18,9 @@ Worked for two years at a German startup (LaLeTu / Digi Sapiens) as a front-end 
 
 In 2026, completed a Master's in Full Stack Development at Epicode Institute of Technology, becoming a full-stack developer.
 
-What drives her: creative problem solving — untangling messy code and building things that just work, even when it means hours of debugging (and a few gray hairs along the way).
+What drives her: she doesn't stop at "it works" — she wants to know why it broke in the first place. Give her a tangled bug or a spaghetti codebase and she'll happily disappear into it until it makes sense again.
 
-Fun fact: "raposinha" comes from her surname, which means "piccola volpe" (tiny fox) in Italian — "raposinha" in Portuguese.`
+Fun fact: "raposinha" comes from her surname, which means "piccola volpe" (tiny fox) in Italian, and "raposinha" in Portuguese.`
 
 export const skills = [
   {
@@ -45,16 +45,38 @@ export const experience = [
   {
     org: "LaLeTu — Digi Sapiens",
     role: "Frontend Developer",
-    period: "~2 years",
+    period: "2023-2025",
     detail:
       "German startup building software that helps children learn to read. Built with Angular + Bootstrap, implemented responsive design across the app, fixed countless bugs, and helped implement a new business model.",
   },
+  {
+    org: "Corporate events & Communication Industry - Various companies",
+    role: "Project Manager and Client Relations",
+    period: "2011 - 2020",
+    detail:
+      "Worked across multiple agencies in the corporate events and communications sector, progressing from coordinator to Project Manager. Managed end-to-end project delivery for major international brands including PepsiCo, IBM, John Deere, Itaú, Unilever, Whirlpool, and Havaianas. Led creative and technical briefings between clients and production teams, translating complex requirements into clear, actionable delivery plans;  Managed simultaneous projects under tight deadlines, maintaining quality and client satisfaction across high-stakes campaigns and live events; Served as primary point of contact for key accounts, handling conflict resolution, expectation management, and strategic planning across Latin America",
+  },
+]
+
+export const education = [
   {
     org: "Epicode Institute of Technology",
     role: "Master's in Full Stack Development",
     period: "Completed 2026",
     detail:
-      "A full-time, intensive program with a hands-on approach, featuring weekly projects to be completed individually or in groups. My final project was ChoreMate.",
+      "A full-time(~900h), intensive program with a hands-on approach, featuring weekly projects to be completed individually or in groups. Her final project was ChoreMate.",
+  },
+  {
+    org: "FreeCodeCamp",
+    role: "Algorithms and Data Structures in JavaScript (300h) ",
+    period: "2021",
+    detail: "",
+  },
+  {
+    org: "Pontifícia Universidade Católica de São Paulo",
+    role: "Bachelor in International Relations",
+    period: "2007-2011",
+    detail: "",
   },
 ]
 

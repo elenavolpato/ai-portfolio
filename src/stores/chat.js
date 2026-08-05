@@ -15,7 +15,7 @@ export const useChatStore = defineStore('chat', {
     messages: [
       makeMessage(
         'assistant',
-        `Hey, I'm ${identity.name.split(' ')[0]} — well, an AI version of her. Ask me who she is, what she's built, her skills, or how to get in touch.`
+        `Hey, I'm an AI assistant for ${identity.name.split(' ')[0]}. Ask me who she is, what she's built, her skills, or how to get in touch.`
       ),
     ],
     pending: false,

@@ -1,7 +1,7 @@
 <script setup>
 import { identity } from "../data/persona.js"
 
-const tags = ["Full-Stack Development", "React · Vue · Angular", "Career Changer"]
+const tags = ["Full-Stack Development", "2 year experience as Frontend developer", "Career Changer", "Freelancer"]
 </script>
 
 <template>
@@ -69,7 +69,16 @@ const tags = ["Full-Stack Development", "React · Vue · Angular", "Career Chang
             </defs>
             <path
               class="connector-line"
-              d="M 95 62 Q 150 90 178 132"
+              d="M 142 46 Q 149 71 161 116"
+              fill="none"
+              stroke="url(#line-pink)"
+              stroke-width="2"
+              pathLength="1"
+              style="animation-delay: 150ms"
+            />
+            <path
+              class="connector-line"
+              d="M 99 113 Q 110 119 139 134"
               fill="none"
               stroke="url(#line-pink)"
               stroke-width="2"
@@ -78,27 +87,68 @@ const tags = ["Full-Stack Development", "React · Vue · Angular", "Career Chang
             />
             <path
               class="connector-line"
-              d="M 275 55 Q 230 90 190 128"
-              fill="none"
-              stroke="url(#line-blue)"
-              stroke-width="2"
-              pathLength="1"
-              style="animation-delay: 420ms"
-            />
-            <path
-              class="connector-line"
-              d="M 90 235 Q 140 190 175 158"
+              d="M 127 180 Q 126 181 141 170"
               fill="none"
               stroke="url(#line-teal)"
               stroke-width="2"
               pathLength="1"
-              style="animation-delay: 540ms"
+              style="animation-delay: 450ms"
+            />
+            <path
+              class="connector-line"
+              d="M 163 247 Q 165 226 168 185"
+              fill="none"
+              stroke="url(#line-blue)"
+              stroke-width="2"
+              pathLength="1"
+              style="animation-delay: 600ms"
+            />
+            <path
+              class="connector-line"
+              d="M 198 46 Q 191 71 179 116"
+              fill="none"
+              stroke="url(#line-pink)"
+              stroke-width="2"
+              pathLength="1"
+              style="animation-delay: 750ms"
+            />
+            <path
+              class="connector-line"
+              d="M 219 113 Q 216 115 198 129"
+              fill="none"
+              stroke="url(#line-teal)"
+              stroke-width="2"
+              pathLength="1"
+              style="animation-delay: 900ms"
+            />
+            <path
+              class="connector-line"
+              d="M 247 180 Q 234 175 203 163"
+              fill="none"
+              stroke="url(#line-teal)"
+              stroke-width="2"
+              pathLength="1"
+              style="animation-delay: 1050ms"
+            />
+            <path
+              class="connector-line"
+              d="M 210 247 Q 200 224 183 182"
+              fill="none"
+              stroke="url(#line-blue)"
+              stroke-width="2"
+              pathLength="1"
+              style="animation-delay: 1200ms"
             />
           </svg>
 
-          <div class="chip chip-pink chip-float" style="top: 34px; left: 10px; animation-delay: 0s"><span class="chip-dot" />React</div>
-          <div class="chip chip-blue chip-float" style="top: 26px; right: 10px; animation-delay: 0.6s"><span class="chip-dot" />Vue 3</div>
-          <div class="chip chip-teal chip-float" style="bottom: 34px; left: 20px; animation-delay: 1.2s"><span class="chip-dot" />Spring Boot</div>
+          <div class="chip chip-pink chip-float" style="top: 24px; left: 50px; animation-delay: 0s"><span class="chip-dot" />React</div>
+          <div class="chip chip-pink chip-float" style="top: 82px; left: 0px; animation-delay: 0.4s"><span class="chip-dot" />Angular</div>
+          <div class="chip chip-teal chip-float" style="top: 140px; left: 0px; animation-delay: 0.8s"><span class="chip-dot" />Spring Boot</div>
+          <div class="chip chip-blue chip-float" style="top: 198px; left: 50px; animation-delay: 1.2s"><span class="chip-dot" />REST API</div>
+          <div class="chip chip-pink chip-float" style="top: 24px; right: 50px; animation-delay: 0.2s"><span class="chip-dot" />Vue 3</div>
+          <div class="chip chip-teal chip-float" style="top: 82px; right: 2px; animation-delay: 0.6s"><span class="chip-dot" />TypeScript</div>
+          <div class="chip chip-teal chip-float" style="top: 140px; right: 14px; animation-delay: 1s"><span class="chip-dot" />Java</div>
+          <div class="chip chip-blue chip-float" style="top: 198px; right: 46px; animation-delay: 1.4s"><span class="chip-dot" />HTML</div>
 
           <div class="hub">
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none">

@@ -1,6 +1,7 @@
 <script setup>
 import { computed } from "vue"
 import ProjectCard from "./ProjectCard.vue"
+import ProjectCarousel from "./ProjectCarousel.vue"
 import SkillsGrid from "./SkillsGrid.vue"
 import ContactCard from "./ContactCard.vue"
 import { renderMarkdownLite } from "../utils/markdown.js"
@@ -14,6 +15,23 @@ const props = defineProps({
 
 const isUser = computed(() => props.message.role === "user")
 const html = computed(() => renderMarkdownLite(props.message.text))
+
+// Consecutive `project` blocks (e.g. "list all your projects") are grouped
+// into one carousel instead of one card per row; everything else stays 1:1.
+const blockGroups = computed(() => {
+  const groups = []
+  for (const block of props.message.blocks) {
+    const last = groups[groups.length - 1]
+    if (block.type === "project" && last?.type === "project") {
+      last.projects.push(block.data)
+    } else if (block.type === "project") {
+      groups.push({ type: "project", projects: [block.data] })
+    } else {
+      groups.push(block)
+    }
+  }
+  return groups
+})
 </script>
 
 <template>
@@ -28,10 +46,11 @@ const html = computed(() => renderMarkdownLite(props.message.text))
       <template v-else>
         <div v-if="message.text" class="bubble-text" v-html="html" />
 
-        <div v-for="(block, i) in message.blocks" :key="i" class="bubble-block">
-          <ProjectCard v-if="block.type === 'project'" :project="block.data" />
-          <SkillsGrid v-else-if="block.type === 'skills'" :groups="block.data.groups" />
-          <ContactCard v-else-if="block.type === 'contact'" :contact="block.data" />
+        <div v-for="(group, i) in blockGroups" :key="i" class="bubble-block">
+          <ProjectCarousel v-if="group.type === 'project' && group.projects.length > 1" :projects="group.projects" />
+          <ProjectCard v-else-if="group.type === 'project'" :project="group.projects[0]" />
+          <SkillsGrid v-else-if="group.type === 'skills'" :groups="group.data.groups" />
+          <ContactCard v-else-if="group.type === 'contact'" :contact="group.data" />
         </div>
       </template>
     </div>

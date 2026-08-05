@@ -4,7 +4,7 @@ import { ref } from "vue"
 const props = defineProps({
   prompts: {
     type: Array,
-    default: () => ["Who are you?", "Favorite project?", "Skills?", "Contact info?"],
+    default: () => ["Who is she?", "Projects?", "Skills?", "What did she study?", "Contact info?"],
   },
 })
 

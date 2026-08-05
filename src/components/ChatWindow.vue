@@ -37,14 +37,16 @@ function selectPrompt(prompt) {
         <span>Ask me anything</span>
       </div>
 
-      <TransitionGroup ref="scrollEl" tag="div" name="message" class="chat-messages">
-        <ChatMessage v-for="m in chat.messages" :key="m.id" :message="m" />
-      </TransitionGroup>
+      <div ref="scrollEl" class="chat-messages">
+        <TransitionGroup tag="div" name="message">
+          <ChatMessage v-for="m in chat.messages" :key="m.id" :message="m" />
+        </TransitionGroup>
+      </div>
 
       <SuggestedPrompts @select="selectPrompt" />
 
       <form class="chat-input-row" @submit.prevent="submit">
-        <input v-model="input" type="text" placeholder="Ask about my projects, skills, or how to reach me..." :disabled="chat.pending" autocomplete="off" />
+        <input v-model="input" type="text" placeholder="Ask about her projects, skills, or how to reach her..." :disabled="chat.pending" autocomplete="off" />
         <button type="submit" :disabled="chat.pending || !input.trim()" aria-label="Send message">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
             <path d="M4 12L20 4L13 20L11 13L4 12Z" fill="currentColor" />
