@@ -68,7 +68,7 @@ const blockGroups = computed(() => {
 }
 
 .bubble {
-  max-width: 85%;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -79,8 +79,8 @@ const blockGroups = computed(() => {
 }
 
 .bubble.is-user {
-  background: linear-gradient(135deg, rgba(255, 107, 91, 0.16), rgba(255, 61, 87, 0.1));
-  border-color: rgba(255, 107, 91, 0.28);
+  background: linear-gradient(135deg, rgba(255, 91, 214, 0.16), rgba(61, 255, 229, 0.1));
+  border-color: rgba(255, 91, 214, 0.28);
 }
 
 .bubble.is-error {
@@ -90,7 +90,6 @@ const blockGroups = computed(() => {
 .bubble-text {
   font-size: 0.92rem;
   line-height: 1.55;
-  white-space: pre-wrap;
 }
 
 .bubble-text :deep(p) {

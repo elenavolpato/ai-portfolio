@@ -31,11 +31,11 @@ export const skills = [
   },
   {
     category: "Backend",
-    items: ["Spring Boot", "REST APIs", "Mailgun", "Java"],
+    items: ["SpringBoot", "REST APIs", "Mailgun", "Java", "JPA"],
   },
   {
     category: "Database",
-    items: ["PostgreSQL"],
+    items: ["PostgreSQL", "MongoDB"],
   },
   {
     category: "Other",

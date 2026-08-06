@@ -89,8 +89,7 @@ onBeforeUnmount(() => {
 }
 
 .carousel-item :deep(.project-card) {
-  max-width: none;
-  height: 100%;
+  min-width: 30px;
 }
 
 .carousel-fade {

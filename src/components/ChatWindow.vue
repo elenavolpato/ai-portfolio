@@ -95,7 +95,7 @@ function selectPrompt(prompt) {
 
 .chat-messages {
   flex: 1 1 auto;
-  min-height: 320px;
+  min-height: 150px;
   max-height: 480px;
   overflow-y: auto;
   padding: 20px 20px 4px;

@@ -36,7 +36,7 @@ defineProps({
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 18px 20px;
-  max-width: 460px;
+  max-width: 600px;
 }
 
 .project-header h3 {
