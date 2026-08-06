@@ -1,9 +1,5 @@
 import { identity, bio, skills, experience, education, projects, contact } from "../data/persona.js"
 
-//const API_KEY = import.meta.env.VITE_GEMINI_API_KEY
-const MODEL = "gemini-3.5-flash-lite"
-const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`
-
 function formatSkills() {
   return skills.map((g) => `- ${g.category}: ${g.items.join(", ")}`).join("\n")
 }
@@ -106,10 +102,6 @@ const FALLBACK_GENERIC =
   "Hmm, something went wrong on my end and I couldn't get a response together. Mind trying again? If it keeps happening, you can always email Elena at elena@raposinha.dev."
 
 export async function sendChatMessage(history) {
-  /* if (!API_KEY) {
-    throw new GeminiError("Missing VITE_GEMINI_API_KEY", FALLBACK_NO_KEY)
-  } */
-
   const contents = history.map((m) => ({
     role: m.role === "assistant" ? "model" : "user",
     parts: [{ text: m.text }],
@@ -136,6 +128,12 @@ export async function sendChatMessage(history) {
   if (!response.ok) {
     if (response.status === 429) {
       throw new GeminiError("Gemini API rate limited", FALLBACK_RATE_LIMIT)
+    }
+    if (response.status === 500) {
+      const body = await response.json().catch(() => null)
+      if (body?.error === "Missing GEMINI_API_KEY") {
+        throw new GeminiError("Missing GEMINI_API_KEY", FALLBACK_NO_KEY)
+      }
     }
     throw new GeminiError(`Gemini API error: ${response.status}`, FALLBACK_GENERIC)
   }
