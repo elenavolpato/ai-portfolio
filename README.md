@@ -5,8 +5,10 @@ briefed with Elena's real bio, skills, experience, and project list, answers
 visitor questions in first person and renders rich inline cards (projects,
 skills grid, contact card) alongside plain conversational replies.
 
-Built with Vue 3 (`<script setup>`) + Vite + Pinia, talking directly to the
-Gemini API (`gemini-2.5-flash`) from the browser.
+Built with Vue 3 (`<script setup>`) + Vite + Pinia. The frontend calls
+`/api/gemini`, a serverless function (`api/gemini.js`) that holds the Gemini
+API key server-side and proxies requests to `gemini-3.5-flash-lite` — the key
+is never shipped to the browser.
 
 ## Setup
 
@@ -16,20 +18,18 @@ Gemini API (`gemini-2.5-flash`) from the browser.
    npm install
    ```
 
-2. Get a free Gemini API key at [aistudio.google.com](https://aistudio.google.com)
-   (no credit card needed — 1,500 requests/day on `gemini-2.5-flash`).
+2. Get a free Gemini API key at [aistudio.google.com](https://aistudio.google.com).
 
-3. Copy `.env.example` to `.env` and paste in your key:
-
-   ```bash
-   cp .env.example .env
-   ```
+3. Add it to `.env.development` at the project root:
 
    ```
-   VITE_GEMINI_API_KEY=your_api_key_here
+   GEMINI_API_KEY=your_api_key_here
    ```
 
-   `.env` is gitignored — never commit your real key.
+   `.env.development` is gitignored — never commit your real key. Note: no
+   `VITE_` prefix — the key is read server-side (by `api/gemini.js` in
+   production, and by a matching dev middleware in `vite.config.js` locally),
+   never exposed to client code.
 
 4. Run the dev server:
 
@@ -37,15 +37,28 @@ Gemini API (`gemini-2.5-flash`) from the browser.
    npm run dev
    ```
 
-If `VITE_GEMINI_API_KEY` is missing, the chat still loads but replies with a
+   `vite.config.js` registers a middleware that mirrors `api/gemini.js`
+   locally, so `/api/gemini` works under plain `npm run dev` without needing
+   the Vercel CLI.
+
+If `GEMINI_API_KEY` is missing, the chat still loads but replies with a
 friendly fallback message instead of erroring out.
+
+### Deploying on Vercel
+
+Set `GEMINI_API_KEY` in the Vercel project's Environment Variables — it's
+read by the serverless function at `api/gemini.js`, so it must be set there
+too (values in `.env.development` are local-only and not deployed).
 
 ## Project structure
 
 ```
+api/
+  gemini.js               # Vercel serverless function: proxies to the Gemini REST API
+  _gemini.js              # shared call logic, reused by the local vite dev middleware
 src/
   data/persona.js        # source of truth: bio, skills, experience, projects, contact
-  services/gemini.js      # builds the system prompt + calls the Gemini REST API
+  services/gemini.js      # builds the system prompt + calls /api/gemini
   utils/parseResponse.js  # extracts ```project / ```skills / ```contact blocks from replies
   utils/markdown.js       # markdown-lite renderer (bold, links, line breaks) for chat text
   stores/chat.js          # Pinia store: message history, send/receive flow

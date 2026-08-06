@@ -10,13 +10,15 @@ export const identity = {
 
 export const bio = `Elena Volpato — Full Stack Developer.
 
-Born and raised in Brazil, now living in Trentino-South Tyrol, Italy — traded caipirinhas and soft mountains for the Dolomites and speck, no regrets.
+Born and raised in Brazil, now living in Trentino-South Tyrol, Italy — traded caipirinhas and soft mountains for alpine peaks and speck, no regrets.
 
 Changed careers in 2021 from event and presentations project manager to front-end developer — went from managing live events to making buttons that actually work (and secretly judging the client's choice of blue).
 
 Worked for two years at a German startup (LaLeTu / Digi Sapiens) as a front-end developer, building software that helps children learn to read. Alongside that, built a few personal apps on the side.
 
 In 2026, completed a Master's in Full Stack Development at Epicode Institute of Technology, becoming a full-stack developer.
+
+What she's up to now: teaching English online, and starting a business helping local shops get an online presence — currently building the website for that and reaching out to prospective clients. Also still actively improving ChoreMate on the side.
 
 What drives her: she doesn't stop at "it works" — she wants to know why it broke in the first place. Give her a tangled bug or a spaghetti codebase and she'll happily disappear into it until it makes sense again.
 

@@ -1,5 +1,4 @@
-const MODEL = "gemini-3.5-flash-lite"
-const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`
+import { callGemini } from "./_gemini.js"
 
 export default async function handler(req, res) {
   if (req.method !== "POST") {
@@ -14,17 +13,8 @@ export default async function handler(req, res) {
   }
 
   try {
-    const geminiRes = await fetch(ENDPOINT, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "x-goog-api-key": apiKey,
-      },
-      body: JSON.stringify(req.body),
-    })
-
-    const data = await geminiRes.json()
-    res.status(geminiRes.status).json(data)
+    const { status, data } = await callGemini(req.body, apiKey)
+    res.status(status).json(data)
   } catch {
     res.status(502).json({ error: "Failed to reach Gemini API" })
   }
