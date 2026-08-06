@@ -1,6 +1,6 @@
 import { identity, bio, skills, experience, education, projects, contact } from "../data/persona.js"
 
-const API_KEY = import.meta.env.VITE_GEMINI_API_KEY
+//const API_KEY = import.meta.env.VITE_GEMINI_API_KEY
 const MODEL = "gemini-3.5-flash-lite"
 const ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`
 
@@ -106,9 +106,9 @@ const FALLBACK_GENERIC =
   "Hmm, something went wrong on my end and I couldn't get a response together. Mind trying again? If it keeps happening, you can always email Elena at elena@raposinha.dev."
 
 export async function sendChatMessage(history) {
-  if (!API_KEY) {
+  /* if (!API_KEY) {
     throw new GeminiError("Missing VITE_GEMINI_API_KEY", FALLBACK_NO_KEY)
-  }
+  } */
 
   const contents = history.map((m) => ({
     role: m.role === "assistant" ? "model" : "user",
@@ -117,7 +117,7 @@ export async function sendChatMessage(history) {
 
   let response
   try {
-    response = await fetch(`${ENDPOINT}?key=${encodeURIComponent(API_KEY)}`, {
+    response = await fetch("/api/gemini", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
