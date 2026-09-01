@@ -60,6 +60,15 @@ export const experience = [
     detail:
       "Worked across multiple agencies in the corporate events and communications sector, progressing from coordinator to Project Manager. Managed end-to-end project delivery for major international brands including PepsiCo, IBM, John Deere, Itaú, Unilever, Whirlpool, and Havaianas. Led creative and technical briefings between clients and production teams, translating complex requirements into clear, actionable delivery plans;  Managed simultaneous projects under tight deadlines, maintaining quality and client satisfaction across high-stakes campaigns and live events; Served as primary point of contact for key accounts, handling conflict resolution, expectation management, and strategic planning across Latin America",
   },
+  {
+    org: "São Paulo City Hall — Circuito da Memória Paulistana",
+    role: "Front-End Developer & QA Analyst",
+    period: "2021 - 2022",
+    detail:
+      "Worked as a Front-End Developer and QA Analyst on Circuito da Memória Paulistana, a cultural heritage initiative organized by São Paulo City Hall. Developed responsive and interactive features using Vue.js and Tailwind, including interactive maps, 360° galleries, and audio guides. Performed functional, regression, and cross-browser testing across desktop and mobile devices, helping identify and resolve high-priority issues before release.",
+    tech: ["Vue.js", "Tailwind CSS", "QA", "Functional Testing", "Cross-Browser Testing"],
+    live: "https://www.circuitomemoriapaulistana.com.br/",
+  },
 ]
 
 export const education = [
@@ -120,15 +129,7 @@ export const projects = [
     live: "https://www.laletu.de/home",
     repo: "",
   },
-  {
-    id: "circuito-memoria",
-    name: "Circuito da Memória Paulistana",
-    description:
-      "Short project for a São Paulo cultural initiative — a 2-month project for the São Paulo prefecture. Worked as frontend developer and QA analyst.",
-    tech: ["Vue", "Tailwind", "QA"],
-    live: "https://circuitomemoriapaulistana.com.br/",
-    repo: "",
-  },
+
   {
     id: "meditation-timer",
     name: "Meditation Timer",
