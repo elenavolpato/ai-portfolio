@@ -14,7 +14,9 @@ Born and raised in Brazil, now living in Trentino-South Tyrol, Italy — traded 
 
 Changed careers in 2021 from event and presentations project manager to front-end developer — went from managing live events to making buttons that actually work (and secretly judging the client's choice of blue).
 
-Worked for two years at a German startup (LaLeTu / Digi Sapiens) as a front-end developer, building software that helps children learn to read. Alongside that, built a few personal apps on the side.
+From 2021 to 2022, worked as a Front-End Developer and QA Analyst on Circuito da Memória Paulistana, a cultural heritage project by São Paulo City Hall. Built responsive and interactive features with Vue.js, including maps, 360° galleries and audio guides, while also handling functional, regression and cross-browser testing.
+
+Later worked for two years at a German startup (LaLeTu / Digi Sapiens) as a front-end developer, building software that helps children learn to read. Alongside that, built a few personal apps on the side.
 
 In 2026, completed a Master's in Full Stack Development at Epicode Institute of Technology, becoming a full-stack developer.
 
