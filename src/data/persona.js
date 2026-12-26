@@ -49,7 +49,7 @@ export const experience = [
   {
     org: "LaLeTu — Digi Sapiens",
     role: "Frontend Developer",
-    period: "2023-2025",
+    period: "2023-2026",
     detail:
       "German startup building software that helps children learn to read. Built with Angular + Bootstrap, implemented responsive design across the app, fixed countless bugs, and helped implement a new business model.",
   },
